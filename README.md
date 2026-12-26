@@ -1,4 +1,4 @@
-<h1 align="center">Yo Mudkios</h1>
+<h1 align="center">Yo, Im Mudkios</h1>
 <h3 align="center">A passionate frontend part time developer next to being a high-schoolernd developer from India</h3>
 
 - 🔭 I’m currently working on **Spoofyify**
