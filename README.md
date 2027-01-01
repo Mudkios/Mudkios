@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Spoofyify**
 
-- 🌱 I’m currently learning **Full stack, JS, game development, Python**
+- 🌱 I’m currently learning **Full stack, JS, game development, Python, Rust**
 
 - 📫 How to reach me **mudkioss@gmail.com**
 
